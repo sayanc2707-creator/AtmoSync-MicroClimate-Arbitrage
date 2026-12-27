@@ -75,11 +75,13 @@ Based on the simulated model outputs:
 ## 8. Repository Structure
 
 ```text
+## 8. Repository Structure
+
+```text
 AtmoSync-MicroClimate-Arbitrage/
 │
-├── README.md
-├── Atmosync_Sayan_final.ipynb
-├── requirements.txt
+├── Dashboard/
+│   └── atmosync_dashboard.html
 │
 ├── Dataset/
 │   ├── sensor_data.csv
@@ -89,11 +91,31 @@ AtmoSync-MicroClimate-Arbitrage/
 │   └── shipment_data.csv
 │
 ├── Results/
-│   ├── Analysis CSV files
-│   └── Visualization PNG files
+│   ├── final_recommendations.csv
+│   ├── best_arbitrage_opportunities.csv
+│   ├── best_feasible_arbitrage.csv
+│   ├── container_risk_analysis.csv
+│   ├── shipment_analysis.csv
+│   ├── financial_summary.csv
+│   ├── profitable_containers.csv
+│   ├── commodity_summary.csv
+│   ├── decision_summary.csv
+│   ├── speed_sensitivity.csv
+│   ├── cost_sensitivity.csv
+│   ├── arbitrage_gain.png
+│   ├── commodity_stress.png
+│   ├── correlation_matrix.png
+│   ├── financial_opportunities.png
+│   ├── remaining_shelf_life.png
+│   ├── rerouting_decisions.png
+│   ├── risk_distribution.png
+│   ├── speed_sensitivity.png
+│   └── spoilage_risk.png
 │
-└── Dashboard/
-    └── atmosync_dashboard.html
+├── Atmosync_Sayan_final.ipynb
+├── README.md
+└── requirements.txt
+```
 ```
 
 ## 9. Model Assumptions and Limitations
