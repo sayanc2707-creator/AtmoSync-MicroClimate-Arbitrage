@@ -1,0 +1,11 @@
+Container_ID,Origin_Market,Quantity_KG,Elapsed_Transit_Days
+C001,Mumbai,10000,3
+C002,Mumbai,12000,4
+C003,Delhi,9000,2
+C004,Delhi,11000,5
+C005,Kolkata,10000,3
+C006,Kolkata,8000,4
+C007,Hyderabad,12000,2
+C008,Hyderabad,9000,5
+C009,Bangalore,11000,3
+C010,Bangalore,10000,4

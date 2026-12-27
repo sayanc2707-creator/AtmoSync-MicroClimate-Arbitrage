@@ -1,0 +1,4 @@
+Commodity,Base_Shelf_Life_Days,Optimal_Temperature,Optimal_Humidity,Base_Price_Per_KG
+Avocado,20,5,90,180
+Mango,15,12,90,100
+Tomato,10,12,85,40
